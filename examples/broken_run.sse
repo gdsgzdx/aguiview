@@ -1,0 +1,14 @@
+: AG-UI broken session fixture (duplicate tool result + unanswered tool call + incomplete run)
+data: {"type":"RUN_STARTED","threadId":"th_01","runId":"run_42","timestamp":1766300000000}
+data: {"type":"TEXT_MESSAGE_START","messageId":"m1","role":"assistant","timestamp":1766300000080}
+data: {"type":"TEXT_MESSAGE_CONTENT","messageId":"m1","delta":"Checking inventory and payment status...","timestamp":1766300000140}
+data: {"type":"TEXT_MESSAGE_END","messageId":"m1","timestamp":1766300000190}
+data: {"type":"TOOL_CALL_START","toolCallId":"call_1","toolCallName":"get_inventory","timestamp":1766300000220}
+data: {"type":"TOOL_CALL_ARGS","toolCallId":"call_1","delta":"{\"sku\":\"SKU-900\"}","timestamp":1766300000260}
+data: {"type":"TOOL_CALL_END","toolCallId":"call_1","timestamp":1766300000310}
+data: {"type":"TOOL_CALL_RESULT","toolCallId":"call_1","content":"{\"inStock\":12}","timestamp":1766300000490}
+data: {"type":"TOOL_CALL_RESULT","toolCallId":"call_1","content":"{\"inStock\":12,\"stale\":true}","timestamp":1766300000530}
+data: {"type":"TOOL_CALL_START","toolCallId":"call_2","toolCallName":"charge_card","timestamp":1766300000600}
+data: {"type":"TOOL_CALL_ARGS","toolCallId":"call_2","delta":"{\"amount\":4900}","timestamp":1766300000650}
+data: {"type":"TOOL_CALL_END","toolCallId":"call_2","timestamp":1766300000700}
+data: {"type":"STATE_DELTA","delta":[{"op":"replace","path":"/step","value":"charging"}],"timestamp":1766300000740}

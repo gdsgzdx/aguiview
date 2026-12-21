@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="782" height="313" viewBox="0 0 782 313" role="img" aria-label="aguiview — AG-UI stream waterfall &amp; protocol checker">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#111827"/><stop offset="100%" stop-color="#0b101b"/></linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, Consolas, monospace; font-size: 12.2px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; fill: #94a3b8; }
+      .badge { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; }
+      @keyframes show0 { 0%,4.01% { opacity: 0; } 6.57%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln0 { opacity: 0; animation: show0 6.24s linear infinite; }
+      @keyframes show1 { 0%,14.42% { opacity: 0; } 16.99%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln1 { opacity: 0; animation: show1 6.24s linear infinite; }
+      @keyframes show2 { 0%,17.95% { opacity: 0; } 20.51%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln2 { opacity: 0; animation: show2 6.24s linear infinite; }
+      @keyframes show3 { 0%,21.47% { opacity: 0; } 24.04%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln3 { opacity: 0; animation: show3 6.24s linear infinite; }
+      @keyframes show4 { 0%,25.0% { opacity: 0; } 27.56%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln4 { opacity: 0; animation: show4 6.24s linear infinite; }
+      @keyframes show5 { 0%,28.53% { opacity: 0; } 31.09%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln5 { opacity: 0; animation: show5 6.24s linear infinite; }
+      @keyframes show6 { 0%,32.05% { opacity: 0; } 34.62%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln6 { opacity: 0; animation: show6 6.24s linear infinite; }
+      @keyframes show7 { 0%,35.58% { opacity: 0; } 38.14%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln7 { opacity: 0; animation: show7 6.24s linear infinite; }
+      @keyframes show8 { 0%,41.19% { opacity: 0; } 43.75%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln8 { opacity: 0; animation: show8 6.24s linear infinite; }
+      @keyframes show9 { 0%,51.6% { opacity: 0; } 54.17%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln9 { opacity: 0; animation: show9 6.24s linear infinite; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="782" height="313" rx="12" fill="url(#bg)" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="0" y="0" width="782" height="36" rx="12" fill="#1e293b"/>
+  <rect x="0" y="24" width="782" height="12" fill="#1e293b"/>
+  <circle cx="22" cy="18" r="6" fill="#ef4444"/><circle cx="42" cy="18" r="6" fill="#f59e0b"/><circle cx="62" cy="18" r="6" fill="#22c55e"/>
+  <text x="391" y="22" text-anchor="middle" class="title">aguiview — AG-UI stream waterfall &amp; protocol checker</text>
+  <g class="ln0">
+    <text x="24" y="62" class="mono"><tspan fill="#64748b">$ </tspan><tspan fill="#f8fafc" font-weight="600">python aguiview.py examples/broken_run.sse --out trace.html --check --color always</tspan></text>
+    <rect x="696" y="48" width="62" height="20" rx="4" fill="#7f1d1d"/>
+    <text x="727" y="62" text-anchor="middle" class="badge" fill="#fecaca">exit 1</text>
+  </g>
+  <g class="ln1">
+    <text x="24" y="87" class="mono"><tspan fill="#f87171" font-weight="700" xml:space="preserve">ERROR</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#c084fc" xml:space="preserve">[DUPLICATE_TOOL_RESULT]</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#94a3b8" xml:space="preserve">#9</tspan><tspan fill="#e2e8f0" xml:space="preserve"> duplicate TOOL_CALL_RESULT (#2) for &#x27;call_1&#x27; (get_inventory)</tspan></text>
+  </g>
+  <g class="ln2">
+    <text x="24" y="108" class="mono"><tspan fill="#f87171" font-weight="700" xml:space="preserve">ERROR</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#c084fc" xml:space="preserve">[UNANSWERED_TOOL_CALL]</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#94a3b8" xml:space="preserve">#10</tspan><tspan fill="#e2e8f0" xml:space="preserve"> tool call &#x27;call_2&#x27; (charge_card) started at #10 never received </tspan></text>
+  </g>
+  <g class="ln3">
+    <text x="24" y="129" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">TOOL_CALL_RESULT</tspan></text>
+  </g>
+  <g class="ln4">
+    <text x="24" y="150" class="mono"><tspan fill="#f87171" font-weight="700" xml:space="preserve">ERROR</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#c084fc" xml:space="preserve">[INCOMPLETE_RUN]</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#94a3b8" xml:space="preserve">#13</tspan><tspan fill="#e2e8f0" xml:space="preserve"> RUN_STARTED without closing RUN_FINISHED or RUN_ERROR</tspan></text>
+  </g>
+  <g class="ln5">
+    <text x="24" y="171" class="mono"><tspan fill="#38bdf8" xml:space="preserve">HTML waterfall written to trace.html</tspan></text>
+  </g>
+  <g class="ln6">
+    <text x="24" y="192" class="mono"><tspan fill="#f87171" font-weight="700" xml:space="preserve">FAIL</tspan><tspan fill="#e2e8f0" xml:space="preserve">: 3 error(s), 0 warning(s) across 13 events (2 tool calls, 740ms).</tspan></text>
+  </g>
+  <line x1="24" y1="225" x2="758" y2="225" stroke="#1e293b" stroke-width="1" class="ln7"/>
+  <g class="ln8">
+    <text x="24" y="249" class="mono"><tspan fill="#64748b">$ </tspan><tspan fill="#f8fafc" font-weight="600">python aguiview.py examples/clean_run.sse --check --color always</tspan></text>
+    <rect x="696" y="235" width="62" height="20" rx="4" fill="#14532d"/>
+    <text x="727" y="249" text-anchor="middle" class="badge" fill="#bbf7d0">exit 0</text>
+  </g>
+  <g class="ln9">
+    <text x="24" y="274" class="mono"><tspan fill="#4ade80" font-weight="700" xml:space="preserve">OK</tspan><tspan fill="#e2e8f0" xml:space="preserve">: 0 errors, 0 warnings across 9 events (1 tool calls, 540ms).</tspan></text>
+  </g>
+</svg>

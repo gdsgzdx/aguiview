@@ -1,0 +1,10 @@
+: AG-UI healthy session fixture
+data: {"type":"RUN_STARTED","threadId":"th_02","runId":"run_43","timestamp":1766300100000}
+data: {"type":"TOOL_CALL_START","toolCallId":"call_1","toolCallName":"get_inventory","timestamp":1766300100060}
+data: {"type":"TOOL_CALL_ARGS","toolCallId":"call_1","delta":"{\"sku\":\"SKU-900\"}","timestamp":1766300100110}
+data: {"type":"TOOL_CALL_END","toolCallId":"call_1","timestamp":1766300100150}
+data: {"type":"TOOL_CALL_RESULT","toolCallId":"call_1","content":"{\"inStock\":12}","timestamp":1766300100340}
+data: {"type":"TEXT_MESSAGE_START","messageId":"m1","role":"assistant","timestamp":1766300100390}
+data: {"type":"TEXT_MESSAGE_CONTENT","messageId":"m1","delta":"SKU-900 has 12 units in stock.","timestamp":1766300100460}
+data: {"type":"TEXT_MESSAGE_END","messageId":"m1","timestamp":1766300100500}
+data: {"type":"RUN_FINISHED","threadId":"th_02","runId":"run_43","timestamp":1766300100540}
